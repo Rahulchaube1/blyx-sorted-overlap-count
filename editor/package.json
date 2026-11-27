@@ -1,0 +1,28 @@
+{
+  "name": "blyx-sorted-overlap-count",
+  "displayName": "Sorted Overlap Count for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Count the multiset intersection of two sorted vectors while honoring repeated keys on both sides.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/sorted_overlap_count.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-sorted-overlap-count.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

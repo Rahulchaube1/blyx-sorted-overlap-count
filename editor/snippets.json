@@ -1,0 +1,12 @@
+{
+  "sorted_overlap_count": {
+    "prefix": "sorted_overlap_count",
+    "body": "sorted_overlap_count(${1:left}, ${2:right})",
+    "description": "Sorted Overlap Count \u00b7 Count the multiset intersection of two sorted vectors while honoring repeated keys on both sides."
+  },
+  "Import sorted_overlap_count": {
+    "prefix": "use_sorted_overlap_count",
+    "body": "use vendor::sorted_overlap_count::sorted_overlap_count;",
+    "description": "Import the installed Sorted Overlap Count module"
+  }
+}
